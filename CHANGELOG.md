@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-12)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f320edb`](https://github.com/stdlib-js/stdlib/commit/f320edb7a60bccb991b25027fd8af70e9d25909a) - widen `seed`/`state` types [(#12568)](https://github.com/stdlib-js/stdlib/pull/12568)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`f320edb`](https://github.com/stdlib-js/stdlib/commit/f320edb7a60bccb991b25027fd8af70e9d25909a) - **fix:** widen `seed`/`state` types [(#12568)](https://github.com/stdlib-js/stdlib/pull/12568) _(by Philipp Burckhardt)_
 -   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
 -   [`d083c3f`](https://github.com/stdlib-js/stdlib/commit/d083c3ff225ae0139f390869d1eb89c84951e013) - **bench:** bound seed growth in `random/base/*` factory benchmarks [(#15130)](https://github.com/stdlib-js/stdlib/pull/15130) _(by Philipp Burckhardt)_
 -   [`b603d47`](https://github.com/stdlib-js/stdlib/commit/b603d47b873c4c30fb25d3cb2368aafc21444d6b) - **test:** add missing closing brace in TypeScript test files [(#12718)](https://github.com/stdlib-js/stdlib/pull/12718) _(by Philipp Burckhardt)_
